@@ -1,4 +1,4 @@
-### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 👫!</a>
+### <a href="https://github.com/dktkwhdk1/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 👫!</a>
 
 # 1. Intro
 
